@@ -1,0 +1,153 @@
+:root{
+  --text_or_nav-color: #333;
+  --random-color_1: #d8f711;
+  --random-color_2: rgb(7, 239, 7);
+  --random-color_3: #fff;
+}
+
+
+/* Reset default browser styles */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* General body styling */
+body{
+  font-family: Arial, sans-serif;
+  line-height: 1.6;    /*Line height is used to control the vertical space between lines of text, it makes lines of text more spaced out or closer together*/
+  background-color: #f4f4f4;
+  color: var(--text_or_nav-color);
+}
+
+/* Navigation Bar */
+header{
+  background: var(--text_or_nav-color);
+  color: var(--random-color_1);
+  padding: 15px, 0;
+  
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+
+}
+
+.logo{
+  font-size: 24px;
+}
+
+#theme-toggle{
+  width: 24px;
+  height: 24px;
+  fill: var(--text_or_nav-color); /*It helps change the icons color*/
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li{
+  margin-left: 20px;
+}
+
+.nav-links a{
+    color: var(--random-color_1);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover{
+  color: var(--random-color_2);
+}
+
+/* Sections */
+.section{
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.header2{
+  display: flex;
+  margin-left: 42%;
+  /* padding: 20px; */
+}
+
+.header2_icon{
+  width:24px;
+  height: 40px;
+}
+
+.btn{
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--random-color_2);
+  color: var(--random-color_3);
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+/* Project-Cards */
+.project-container{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.project-card{
+  background: var(--random-color_3);
+  padding:20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact form */
+form{
+  max-width:400px;
+  margin: auto;
+}
+
+form input,
+form textarea{
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+footer{
+  background: var(--text_or_nav-color);
+  color: var(--random-color_3);
+  text-align: center;
+  padding: 15px 0;
+
+}
+
+/* Dark Mode */
+.dark-mode{
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.dark-mode header,
+.dark-mode footer{
+  background-color: #1f1f1f;
+
+}
+
+
+.dark-mode .project-card{
+  background-color: #1f1f1f;
+}
+
+
